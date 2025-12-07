@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="icon" href="./assets/img/vr_logo.png" type="image/x-icon" />
+    <title>NeuroVR - эргореабилитация после травм</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar__container">
+        <div class="navbar__brand">
+          <div class="navbar__logo">
+            <span class="logo-text">NeuroVR</span>
+          </div>
+        </div>
+
+        <!-- Центр: Навигация -->
+        <nav class="navbar__nav">
+          <a href="#hero" class="nav-link active">Главная</a>
+          <a href="#solution" class="nav-link">Решение</a>
+          <a href="#how-it-works" class="nav-link">Как это работает</a>
+          <a href="#benefits" class="nav-link">Преимущества</a>
+          <a href="#technology" class="nav-link">Технологии</a>
+          <a href="#testimonials" class="nav-link">Отзывы</a>
+        </nav>
+
+        <!-- Правая часть: Контакты и CTA -->
+        <div class="navbar__actions">
+          <a href="tel:+78001234567" class="navbar__phone">
+            <span class="phone-icon">📞</span>
+            +7 (800) 123-45-67
+          </a>
+          <button class="navbar__cta open-modal-btn" id="testModalBtn">
+            Бесплатная консультация
+          </button>
+
+          <!-- Мобильное меню -->
+          <button class="navbar__toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Модальное окно -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal">
+          <div class="modal-header">
+              <h2 class="modal-title">Свяжитесь с нами</h2>
+              <button class="modal-close" id="modalClose">&times;</button>
+          </div>
+          <div class="modal-body">
+              <form id="contactForm">
+                  <div class="form-group">
+                      <label class="form-label" for="fullName">ФИО</label>
+                      <input
+                          type="text"
+                          class="form-input"
+                          id="fullName"
+                          placeholder="Введите ваше полное имя"
+                          required
+                      />
+                  </div>
+                  <div class="form-group">
+                      <label class="form-label" for="phoneNumber">Номер телефона</label>
+                      <input
+                          type="tel"
+                          class="form-input"
+                          id="phoneNumber"
+                          placeholder="+7 (XXX) XXX-XX-XX"
+                          required
+                      />
+                  </div>
+                  <div class="form-group">
+                      <label class="form-label" for="comment">Комментарий</label>
+                      <textarea
+                          class="form-input"
+                          id="comment"
+                          placeholder="Введите ваш комментарий или вопрос"
+                      ></textarea>
+                  </div>
+              </form>
+          </div>
+          <div class="modal-footer">
+              <button class="btn btn-secondary" id="closeBtn">Закрыть</button>
+              <button class="btn btn-primary" id="submitBtn">Отправить</button>
+          </div>
+      </div>
+  </div>
+
+    <section class="hero">
+      <div class="hero__container">
+        <!-- Левая часть: Текст и CTA -->
+        <div class="hero__content">
+          <!-- Логотип - место для твоего -->
+          <div class="hero__logo">
+            <!-- Твой логотип здесь (svg/img) -->
+          </div>
+
+          <!-- Заголовок -->
+          <h1 class="hero__title">
+            Восстановление,
+            <span class="gradient-text">которое меняет реальность</span>
+          </h1>
+
+          <!-- Подзаголовок -->
+          <p class="hero__subtitle">
+            Инновационная эргореабилитация в виртуальной реальности для
+            восстановления после травм, инсультов и операций. Верните себе
+            радость движения через знакомые бытовые действия.
+          </p>
+
+          <!-- Кнопки CTA -->
+          <div class="hero__cta">
+            <button class="cta-button cta-button--primary open-modal-btn" id="testModalBtn">
+              Записаться на демо
+            </button>
+          </div>
+
+          <!-- Дополнительная информация (опционально) -->
+          <div class="hero__features">
+            <div class="feature">
+              <div class="feature__icon">✓</div>
+              <span>Безопасно</span>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">✓</div>
+              <span>Персонализировано</span>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">✓</div>
+              <span>Доказанная эффективность</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая часть: Визуал -->
+        <div class="hero__visual">
+          <!-- Основной визуал -->
+          <div class="visual-container">
+            <!-- Видео-бэкграунд или 3D-сцена -->
+            <div
+              class="vr-scene"
+              style="background-image: url(./assets/img/vr-rehub.png)"
+            >
+              <!-- Твое видео или интерактивная 3D-сцена здесь -->
+            </div>
+
+            <!-- Наложение UI аватара -->
+            <div class="vr-ui">
+              <!-- Здесь можно разместить UI элементы: 
+                     - Прогресс-бар выполнения задания
+                     - Подсказки интерфейса
+                     - Статус выполнения -->
+            </div>
+
+            <!-- Плавающие элементы для динамики -->
+            <div class="floating-elements">
+              <div class="element element--1">🎯</div>
+              <div class="element element--2">⚡</div>
+              <div class="element element--3">📊</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem-solution" id="solution">
+      <div class="container">
+        <!-- Заголовок раздела -->
+        <div class="section-header">
+          <h2 class="section-title">
+            Почему традиционные методы
+            <span class="gradient-text">не работают</span>
+          </h2>
+          <p class="section-subtitle">
+            И как мы это исправляем с помощью виртуальной реальности
+          </p>
+        </div>
+
+        <div class="problem-solution__grid">
+          <!-- Левая колонка - ПРОБЛЕМА -->
+          <div class="problem-column">
+            <div class="problem-card">
+              <!-- Заголовок проблемы -->
+              <div class="problem-header">
+                <div class="problem-icon">😔</div>
+                <h3 class="problem-title">
+                  Реальность традиционной реабилитации
+                </h3>
+              </div>
+
+              <!-- Список проблем -->
+              <div class="problems-list">
+                <div class="problem-item">
+                  <div class="problem-item__icon">❌</div>
+                  <div class="problem-item__content">
+                    <h4>Однообразие и скука</h4>
+                    <p>
+                      Одни и те же упражнения изо дня в день. Отсутствие
+                      мотивации продолжать лечение.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="problem-item">
+                  <div class="problem-item__icon">❌</div>
+                  <div class="problem-item__content">
+                    <h4>Отсутствие вовлеченности</h4>
+                    <p>
+                      Механическое выполнение движений без эмоциональной
+                      вовлеченности мозга.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="problem-item">
+                  <div class="problem-item__icon">❌</div>
+                  <div class="problem-item__content">
+                    <h4>Нет связи с реальной жизнью</h4>
+                    <p>
+                      Тренировки в стерильных условиях не готовят к бытовым
+                      challenges.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="problem-item">
+                  <div class="problem-item__icon">❌</div>
+                  <div class="problem-item__content">
+                    <h4>Сложность отслеживания прогресса</h4>
+                    <p>Нет четких метрик и визуализации улучшений.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Статистика проблемы -->
+              <div class="problem-stats">
+                <div class="stat">
+                  <div class="stat-number">68%</div>
+                  <div class="stat-label">пациентов бросают реабилитацию</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">42%</div>
+                  <div class="stat-label">
+                    снижение мотивации через 2 недели
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Центральная разделительная линия -->
+          <div class="divider-column">
+            <div class="divider-line">
+              <div class="divider-arrow">➡️</div>
+              <div class="divider-text">Превращаем в</div>
+            </div>
+          </div>
+
+          <!-- Правая колонка - РЕШЕНИЕ -->
+          <div class="solution-column">
+            <div class="solution-card">
+              <!-- Заголовок решения -->
+              <div class="solution-header">
+                <div class="solution-icon">🚀</div>
+                <h3 class="solution-title">Наш подход с VR реабилитацией</h3>
+              </div>
+
+              <!-- Список решений -->
+              <div class="solutions-list">
+                <div class="solution-item">
+                  <div class="solution-item__icon">🎮</div>
+                  <div class="solution-item__content">
+                    <h4>Геймификация процесса</h4>
+                    <p>
+                      Превращаем упражнения в увлекательные квесты и challenges.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="solution-item">
+                  <div class="solution-item__icon">🧠</div>
+                  <div class="solution-item__content">
+                    <h4>Полное погружение</h4>
+                    <p>
+                      Мозг и тело работают вместе в реалистичных VR-сценариях.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="solution-item">
+                  <div class="solution-item__icon">🏠</div>
+                  <div class="solution-item__content">
+                    <h4>Бытовые сценарии</h4>
+                    <p>
+                      Тренируем именно те движения, которые нужны в повседневной
+                      жизни.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="solution-item">
+                  <div class="solution-item__icon">📊</div>
+                  <div class="solution-item__content">
+                    <h4>Детальная аналитика</h4>
+                    <p>
+                      Реальное время отслеживания прогресса с визуализацией
+                      результатов.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Демо-сцена решения -->
+              <div class="solution-demo">
+                <div class="demo-scene">
+                  <div class="demo-progress">
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <div class="progress-text">
+                      Задание: Налить чай • Прогресс: 75%
+                    </div>
+                  </div>
+                  <div class="demo-stats">
+                    <div class="demo-stat">
+                      <span>Точность:</span>
+                      <strong>92%</strong>
+                    </div>
+                    <div class="demo-stat">
+                      <span>Время:</span>
+                      <strong>1:45</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CTA внутри решения -->
+              <div class="solution-cta">
+                <button
+                  class="cta-button cta-button--primary open-modal-btn" id="testModalBtn"
+                >
+                  Попробовать демо-версию
+                </button>
+                <p class="cta-note">Бесплатное 15-минутное занятие</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <!-- Заголовок раздела -->
+        <div class="section-header">
+          <h2 class="section-title">
+            Как это <span class="gradient-text">работает</span>
+          </h2>
+          <p class="section-subtitle">
+            Всего 3 простых шага от первой консультации до значимых результатов
+          </p>
+        </div>
+
+        <!-- Основная временная шкала -->
+        <div class="timeline">
+          <!-- Шаг 1 -->
+          <div class="timeline-step">
+            <div class="step-indicator">
+              <div class="step-number">01</div>
+              <div class="step-line"></div>
+            </div>
+
+            <div class="step-content">
+              <div class="step-header">
+                <div class="step-icon">📊</div>
+                <h3 class="step-title">Диагностика и настройка</h3>
+              </div>
+
+              <div class="step-description">
+                <p>
+                  Наш специалист проводит первичную оценку вашего состояния и
+                  определяет индивидуальные цели реабилитации.
+                </p>
+              </div>
+
+              <div class="step-features">
+                <div class="feature-tag">Консультация врача</div>
+                <div class="feature-tag">Оценка возможностей</div>
+                <div class="feature-tag">Персональный план</div>
+              </div>
+
+              <!-- Визуализация шага -->
+              <div class="step-visual">
+                <div class="visual-card">
+                  <div class="card-header">
+                    <div class="card-avatar">👨‍⚕️</div>
+                    <div class="card-info">
+                      <div class="card-title">Доктор Алексей</div>
+                      <div class="card-subtitle">
+                        Специалист по реабилитации
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-content">
+                    <div class="metric">
+                      <span>Цель:</span>
+                      <strong>Восстановление моторики правой руки</strong>
+                    </div>
+                    <div class="metric">
+                      <span>Сложность:</span>
+                      <strong>Начальный уровень</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Шаг 2 -->
+          <div class="timeline-step">
+            <div class="step-indicator">
+              <div class="step-number">02</div>
+              <div class="step-line"></div>
+            </div>
+
+            <div class="step-content">
+              <div class="step-header">
+                <div class="step-icon">🕶️</div>
+                <h3 class="step-title">Погружение в VR</h3>
+              </div>
+
+              <div class="step-description">
+                <p>
+                  Вы надеваете VR-шлем и оказываетесь в уютной виртуальной
+                  среде, созданной для комфортной реабилитации.
+                </p>
+              </div>
+
+              <div class="step-features">
+                <div class="feature-tag">Реалистичная графика</div>
+                <div class="feature-tag">Комфортная среда</div>
+                <div class="feature-tag">Полное погружение</div>
+              </div>
+
+              <!-- Визуализация шага -->
+              <div class="step-visual">
+                <div class="vr-scene-preview">
+                  <div class="scene-environment">
+                    <div class="scene-object kitchen"></div>
+                    <div class="scene-object table"></div>
+                    <div class="scene-object mug"></div>
+                  </div>
+                  <div class="scene-info">
+                    <div class="scene-title">Виртуальная кухня</div>
+                    <div class="scene-stats">
+                      <div class="stat">🎯 Уровень: Начальный</div>
+                      <div class="stat">⏱️ Время: 15-20 мин</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Шаг 3 -->
+          <div class="timeline-step">
+            <div class="step-indicator">
+              <div class="step-number">03</div>
+              <div class="step-line"></div>
+            </div>
+
+            <div class="step-content">
+              <div class="step-header">
+                <div class="step-icon">🎯</div>
+                <h3 class="step-title">Тренировка и результат</h3>
+              </div>
+
+              <div class="step-description">
+                <p>
+                  Выполняйте задания в виртуальной реальности, а система
+                  отслеживает ваш прогресс в реальном времени.
+                </p>
+              </div>
+
+              <div class="step-features">
+                <div class="feature-tag">Интерактивные задания</div>
+                <div class="feature-tag">Мгновенная обратная связь</div>
+                <div class="feature-tag">Отслеживание прогресса</div>
+              </div>
+
+              <!-- Визуализация шага -->
+              <div class="step-visual">
+                <div class="progress-demo">
+                  <div class="task-progress">
+                    <div class="task-header">
+                      <span>Задание: Налить чай в кружку</span>
+                      <span class="task-score">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                    <div class="task-metrics">
+                      <div class="metric">
+                        <span>Точность движений:</span>
+                        <strong>92%</strong>
+                      </div>
+                      <div class="metric">
+                        <span>Время выполнения:</span>
+                        <strong>1:24</strong>
+                      </div>
+                      <div class="metric">
+                        <span>Повторений:</span>
+                        <strong>8/10</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA блок -->
+        <div class="works-cta">
+          <div class="cta-card">
+            <h3 class="cta-title">Готовы начать восстановление?</h3>
+            <p class="cta-subtitle">
+              Запишитесь на бесплатную демо-сессию и ощутите преимущества
+              VR-реабилитации
+            </p>
+            <div class="cta-actions">
+              <button class="cta-button cta-button--primary open-modal-btn" id="testModalBtn">
+                Записаться на демо
+              </button>
+              <button class="cta-button cta-button--secondary">
+                Смотреть пример сеанса
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-features" id="benefits">
+      <div class="container">
+        <!-- Заголовок раздела -->
+        <div class="section-header">
+          <h2 class="section-title">
+            Преимущества <span class="gradient-text">VR-реабилитации</span>
+          </h2>
+          <p class="section-subtitle">
+            Почему наш подход эффективнее традиционных методов восстановления
+          </p>
+        </div>
+
+        <!-- Основная сетка карточек -->
+        <div class="benefits-grid">
+          <!-- Карточка 1: Мотивация -->
+          <div class="benefit-card">
+            <div class="card-header">
+              <div class="card-icon">🎮</div>
+              <h3 class="card-title">Мотивация через геймификацию</h3>
+            </div>
+            <div class="card-content">
+              <p class="card-description">
+                Превращаем рутинные упражнения в увлекательные квесты с системой
+                достижений и мгновенной обратной связью.
+              </p>
+              <div class="card-features">
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Система уровней и наград</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Визуализация прогресса</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Мгновенная обратная связь</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-stats">
+              <div class="stat">
+                <div class="stat-value">+87%</div>
+                <div class="stat-label">регулярность занятий</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 2: Эффективность -->
+          <div class="benefit-card">
+            <div class="card-header">
+              <div class="card-icon">🎯</div>
+              <h3 class="card-title">Прицельная эффективность</h3>
+            </div>
+            <div class="card-content">
+              <p class="card-description">
+                Тренируем именно те движения, которые необходимы в повседневной
+                жизни, а не абстрактные упражнения.
+              </p>
+              <div class="card-features">
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Бытовые сценарии</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Функциональные движения</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Нейропластичность</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-stats">
+              <div class="stat">
+                <div class="stat-value">2.3x</div>
+                <div class="stat-label">скорость восстановления</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 3: Безопасность -->
+          <div class="benefit-card">
+            <div class="card-header">
+              <div class="card-icon">🛡️</div>
+              <h3 class="card-title">Полная безопасность</h3>
+            </div>
+            <div class="card-content">
+              <p class="card-description">
+                Ошибки в виртуальной реальности не ведут к реальным
+                последствиям, что позволяет тренироваться без страха.
+              </p>
+              <div class="card-features">
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Контролируемая среда</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Отсутствие риска травм</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Психологический комфорт</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-stats">
+              <div class="stat">
+                <div class="stat-value">100%</div>
+                <div class="stat-label">безопасность занятий</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 4: Персонализация -->
+          <div class="benefit-card">
+            <div class="card-header">
+              <div class="card-icon">✨</div>
+              <h3 class="card-title">Индивидуальная настройка</h3>
+            </div>
+            <div class="card-content">
+              <p class="card-description">
+                Программа автоматически подстраивается под ваши возможности и
+                прогресс, обеспечивая оптимальную нагрузку.
+              </p>
+              <div class="card-features">
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Адаптивная сложность</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Персональные цели</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-dot"></span>
+                  <span>Гибкие сценарии</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-stats">
+              <div class="stat">
+                <div class="stat-value">94%</div>
+                <div class="stat-label">точность подбора нагрузки</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Дополнительные преимущества -->
+        <div class="additional-benefits">
+          <div class="benefits-row">
+            <div class="mini-card">
+              <div class="mini-icon">📊</div>
+              <div class="mini-content">
+                <h4>Детальная аналитика</h4>
+                <p>Отслеживание прогресса по 15+ метрикам</p>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">👨‍👩‍👧‍👦</div>
+              <div class="mini-content">
+                <h4>Поддержка близких</h4>
+                <p>Родственники могут наблюдать за прогрессом</p>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">🏠</div>
+              <div class="mini-content">
+                <h4>Домашние занятия</h4>
+                <p>Возможность продолжать реабилитацию дома</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="technology-platform" id="technology">
+      <div class="container">
+        <!-- Заголовок раздела -->
+        <div class="section-header">
+          <h2 class="section-title">
+            Технологии <span class="gradient-text">и платформа</span>
+          </h2>
+          <p class="section-subtitle">
+            Мощное сочетание современного оборудования и интеллектуального
+            программного обеспечения
+          </p>
+        </div>
+
+        <!-- Основной контент -->
+        <div class="tech-content">
+          <!-- Левая часть: Оборудование -->
+          <div class="tech-section">
+            <div class="tech-header">
+              <div class="tech-icon">🕶️</div>
+              <h3 class="tech-title">VR-Оборудование</h3>
+              <p class="tech-subtitle">
+                Работаем с ведущими производителями VR-устройств
+              </p>
+            </div>
+
+            <!-- Логотипы платформ -->
+            <div class="platforms-grid">
+              <div class="platform-card">
+                <div class="platform-logo">
+                  <!-- Заглушка для лого Oculus -->
+                  <div class="logo-placeholder">OCULUS</div>
+                </div>
+                <div class="platform-info">
+                  <h4>Meta Quest</h4>
+                  <p>Беспроводные VR-шлемы для максимальной свободы движений</p>
+                </div>
+              </div>
+
+              <div class="platform-card">
+                <div class="platform-logo">
+                  <!-- Заглушка для лого HTC -->
+                  <div class="logo-placeholder">HTC VIVE</div>
+                </div>
+                <div class="platform-info">
+                  <h4>HTC VIVE</h4>
+                  <p>Премиум качество отслеживания и реалистичность</p>
+                </div>
+              </div>
+
+              <div class="platform-card">
+                <div class="platform-logo">
+                  <!-- Заглушка для лого Valve -->
+                  <div class="logo-placeholder">VALVE</div>
+                </div>
+                <div class="platform-info">
+                  <h4>Valve Index</h4>
+                  <p>Высокая частота обновления для плавности движений</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Технические характеристики -->
+            <div class="tech-specs">
+              <h4>Ключевые возможности оборудования:</h4>
+              <div class="specs-grid">
+                <div class="spec-item">
+                  <div class="spec-icon">🎯</div>
+                  <div class="spec-content">
+                    <strong>Точность отслеживания</strong>
+                    <span>До 0.1° для точных движений</span>
+                  </div>
+                </div>
+                <div class="spec-item">
+                  <div class="spec-icon">⚡</div>
+                  <div class="spec-content">
+                    <strong>Частота обновления</strong>
+                    <span>90-120 Гц для плавности</span>
+                  </div>
+                </div>
+                <div class="spec-item">
+                  <div class="spec-icon">👋</div>
+                  <div class="spec-content">
+                    <strong>Контроллеры</strong>
+                    <span>Определение каждого пальца</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая часть: ПО -->
+          <div class="tech-section">
+            <div class="tech-header">
+              <div class="tech-icon">💻</div>
+              <h3 class="tech-title">Программное обеспечение</h3>
+              <p class="tech-subtitle">
+                Собственная разработка с фокусом на эрготерапии
+              </p>
+            </div>
+
+            <!-- Демо интерфейса в стиле Notion -->
+            <div class="software-demo">
+              <div class="demo-container">
+                <!-- Верхняя панель как в Notion -->
+                <div class="demo-header">
+                  <div class="demo-nav">
+                    <div class="nav-item active">Панель пациента</div>
+                    <div class="nav-item">Аналитика</div>
+                    <div class="nav-item">Настройки</div>
+                  </div>
+                  <div class="demo-actions">
+                    <div class="action-btn">📊</div>
+                    <div class="action-btn">⚙️</div>
+                  </div>
+                </div>
+
+                <!-- Контент как в Notion -->
+                <div class="demo-content">
+                  <!-- Блок текущего задания -->
+                  <div class="content-block">
+                    <div class="block-header">
+                      <h4>Текущее задание: Утренний кофе</h4>
+                      <div class="block-badge">Активно</div>
+                    </div>
+                    <div class="block-progress">
+                      <div class="progress-info">
+                        <span>Прогресс: 6/8 повторений</span>
+                        <span>75%</span>
+                      </div>
+                      <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Блок статистики -->
+                  <div class="content-block">
+                    <div class="block-header">
+                      <h4>Статистика за сегодня</h4>
+                    </div>
+                    <div class="stats-grid">
+                      <div class="stat-card">
+                        <div class="stat-value">92%</div>
+                        <div class="stat-label">Точность</div>
+                      </div>
+                      <div class="stat-card">
+                        <div class="stat-value">15min</div>
+                        <div class="stat-label">Время</div>
+                      </div>
+                      <div class="stat-card">
+                        <div class="stat-value">24</div>
+                        <div class="stat-label">Повторения</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Блок следующих заданий -->
+                  <div class="content-block">
+                    <div class="block-header">
+                      <h4>Следующие задания</h4>
+                    </div>
+                    <div class="tasks-list">
+                      <div class="task-item">
+                        <div class="task-icon">🍽️</div>
+                        <div class="task-info">
+                          <strong>Сервировка стола</strong>
+                          <span>Расстановка посуды</span>
+                        </div>
+                        <div class="task-status">🔒</div>
+                      </div>
+                      <div class="task-item">
+                        <div class="task-icon">📚</div>
+                        <div class="task-info">
+                          <strong>Чтение книги</strong>
+                          <span>Перелистывание страниц</span>
+                        </div>
+                        <div class="task-status">🔒</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Особенности ПО -->
+            <div class="software-features">
+              <h4>Ключевые особенности платформы:</h4>
+              <div class="features-list">
+                <div class="feature-item">
+                  <div class="feature-icon">🎛️</div>
+                  <div class="feature-content">
+                    <strong>Интуитивный интерфейс</strong>
+                    <span
+                      >Простота использования для пациентов любого
+                      возраста</span
+                    >
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-icon">📈</div>
+                  <div class="feature-content">
+                    <strong>Детальная аналитика</strong>
+                    <span>Отслеживание 20+ метрик эффективности</span>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-icon">🔄</div>
+                  <div class="feature-content">
+                    <strong>Автоматическая адаптация</strong>
+                    <span>План лечения корректируется по мере прогресса</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-cases" id="testimonials">
+      <div class="container">
+        <!-- Заголовок раздела -->
+        <div class="section-header">
+          <h2 class="section-title">
+            Истории <span class="gradient-text">успеха</span>
+          </h2>
+          <p class="section-subtitle">
+            Реальные результаты наших пациентов, которые вернулись к полноценной
+            жизни
+          </p>
+        </div>
+
+        <!-- Основной контент -->
+        <div class="testimonials-content">
+          <!-- Левая колонка: Основные отзывы -->
+          <div class="testimonials-main">
+            <!-- Главный отзыв с видео -->
+            <div class="featured-testimonial">
+              <div class="testimonial-video">
+                <div class="video-placeholder">
+                  <div class="play-button">
+                    <div class="play-icon">▶</div>
+                  </div>
+                  <div class="video-overlay">
+                    <h4>История Михаила</h4>
+                    <p>Восстановление после инсульта</p>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-content">
+                <div class="quote-icon">❝</div>
+                <blockquote class="testimonial-text">
+                  "После инсульта я не мог держать вилку. Через 3 недели занятий
+                  в VR я впервые поужинал самостоятельно. Это был самый
+                  счастливый момент за последние полгода!"
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <!-- Заглушка для фото -->
+                    <div class="avatar-placeholder">М</div>
+                  </div>
+                  <div class="author-info">
+                    <h4>Михаил, 54 года</h4>
+                    <p>Восстановление после ишемического инсульта</p>
+                    <div class="treatment-duration">
+                      <span class="duration-badge">3 недели занятий</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="progress-stats">
+                  <div class="progress-item">
+                    <span>Мелкая моторика:</span>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                    <span>85%</span>
+                  </div>
+                  <div class="progress-item">
+                    <span>Координация:</span>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 78%"></div>
+                    </div>
+                    <span>78%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Сетка дополнительных отзывов -->
+            <div class="testimonials-grid">
+              <!-- Отзыв 1 -->
+              <div class="testimonial-card">
+                <div class="card-content">
+                  <div class="quote-icon">❝</div>
+                  <blockquote class="testimonial-text">
+                    "За 2 месяца VR-реабилитации я научился заново писать.
+                    Первая подпись в паспорте - это было как рождение заново!"
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <div class="author-avatar">
+                      <div class="avatar-placeholder">А</div>
+                    </div>
+                    <div class="author-info">
+                      <h4>Анна, 48 лет</h4>
+                      <p>Реабилитация после травмы руки</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="achievement-badge">
+                  <span>Достижение: Первая подпись</span>
+                </div>
+              </div>
+
+              <!-- Отзыв 2 -->
+              <div class="testimonial-card">
+                <div class="card-content">
+                  <div class="quote-icon">❝</div>
+                  <blockquote class="testimonial-text">
+                    "Благодаря игровому подходу я наконец-то перестал пропускать
+                    занятия. Теперь жду каждую тренировку!"
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <div class="author-avatar">
+                      <div class="avatar-placeholder">С</div>
+                    </div>
+                    <div class="author-info">
+                      <h4>Сергей, 36 лет</h4>
+                      <p>Восстановление после ДТП</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="achievement-badge">
+                  <span>100% посещаемость</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая колонка: Статистика и кейсы -->
+          <div class="cases-sidebar">
+            <!-- Общая статистика -->
+            <div class="stats-widget">
+              <h3>Результаты за 2024 год</h3>
+              <div class="stats-grid">
+                <div class="stat-item">
+                  <div class="stat-number">94%</div>
+                  <div class="stat-label">пациентов отмечают улучшение</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">2.1x</div>
+                  <div class="stat-label">
+                    выше эффективность vs традиционные методы
+                  </div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">87%</div>
+                  <div class="stat-label">регулярность занятий</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">156</div>
+                  <div class="stat-label">пациентов вернулись к работе</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Мини-кейсы -->
+            <div class="mini-cases">
+              <h3>Короткие истории</h3>
+
+              <div class="mini-case">
+                <div class="case-avatar">
+                  <div class="avatar-placeholder small">Е</div>
+                </div>
+                <div class="case-content">
+                  <h4>Елена, 61 год</h4>
+                  <p>"Смогла самостоятельно одеться через 4 недели занятий"</p>
+                  <div class="case-progress">
+                    <span>Прогресс: </span>
+                    <div class="progress-dots">
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-case">
+                <div class="case-avatar">
+                  <div class="avatar-placeholder small">Д</div>
+                </div>
+                <div class="case-content">
+                  <h4>Дмитрий, 42 года</h4>
+                  <p>"Вернулся к игре на гитаре после травмы кисти"</p>
+                  <div class="case-progress">
+                    <span>Прогресс: </span>
+                    <div class="progress-dots">
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot"></span>
+                      <span class="dot"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-case">
+                <div class="case-avatar">
+                  <div class="avatar-placeholder small">О</div>
+                </div>
+                <div class="case-content">
+                  <h4>Ольга, 57 лет</h4>
+                  <p>"Научилась готовить обед без посторонней помощи"</p>
+                  <div class="case-progress">
+                    <span>Прогресс: </span>
+                    <div class="progress-dots">
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                      <span class="dot active"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA для записи -->
+            <div class="sidebar-cta">
+              <h4>Начните свой путь к восстановлению</h4>
+              <p>
+                Присоединяйтесь к 1000+ пациентам, которые уже вернулись к
+                полноценной жизни
+              </p>
+              <button class="cta-button cta-button--primary open-modal-btn" id="testModalBtn">
+                Записаться на консультацию
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Видео-галерея -->
+        <div class="video-gallery">
+          <h3>Видео-отзывы пациентов</h3>
+          <div class="gallery-grid">
+            <div class="video-thumbnail">
+              <div class="thumbnail-placeholder">
+                <div class="play-indicator">▶</div>
+                <div class="video-info">
+                  <h5>История восстановления</h5>
+                  <p>Алексей, 45 лет. Реабилитация после операции на плече</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-thumbnail">
+              <div class="thumbnail-placeholder">
+                <div class="play-indicator">▶</div>
+                <div class="video-info">
+                  <h5>Возвращение к хобби</h5>
+                  <p>Мария, 52 года. Восстановление мелкой моторики</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-thumbnail">
+              <div class="thumbnail-placeholder">
+                <div class="play-indicator">▶</div>
+                <div class="video-info">
+                  <h5>Семейная история</h5>
+                  <p>Семья Петровых. Комплексная реабилитация</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="neuro-squad">
+      <div class="quantum-frame">
+        <div class="section-header">
+          <h2 class="section-title">
+            Наша <span class="gradient-text">команда</span>
+          </h2>
+          <p class="section-subtitle">
+            Молодые специалисты, объединенные идеей сделать VR-реабилитацию
+            доступной
+          </p>
+        </div>
+
+        <div class="operative-grid">
+          <!-- Екатерина Морозова -->
+          <div class="cyber-operative">
+            <div class="bio-avatar">
+              <div class="neuro-port">👩‍🏫</div>
+            </div>
+            <div class="operative-data">
+              <h3 class="callsign">Екатерина Морозова</h3>
+              <p class="specialization">Руководитель проекта</p>
+              <div class="metrics-grid">
+                <div class="metric-node">
+                  <span class="metric-value">20+</span>
+                  <span class="metric-label">лет преподавания</span>
+                </div>
+                <div class="metric-node">
+                  <span class="metric-value">3+</span>
+                  <span class="metric-label">исследовательских проекта</span>
+                </div>
+              </div>
+              <p class="neuro-bio">
+                Преподаватель УлГУ, курирует научную составляющую проекта и
+                взаимодействие с медицинскими учреждениями. Обеспечивает
+                методологическую поддержку.
+              </p>
+              <div class="skill-array">
+                <span class="skill-chip">Научное руководство</span>
+                <span class="skill-chip">Методология</span>
+                <span class="skill-chip">Координация</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Алина Абдарахманова -->
+          <div class="cyber-operative">
+            <div class="bio-avatar">
+              <div class="neuro-port">👩‍⚕️</div>
+            </div>
+            <div class="operative-data">
+              <h3 class="callsign">Алина Абдарахманова</h3>
+              <p class="specialization">Медицинский специалист</p>
+              <div class="metrics-grid">
+                <div class="metric-node">
+                  <span class="metric-value">2+</span>
+                  <span class="metric-label">года в реабилитации</span>
+                </div>
+                <div class="metric-node">
+                  <span class="metric-value">студент</span>
+                  <span class="metric-label">медицинского факультета</span>
+                </div>
+              </div>
+              <p class="neuro-bio">
+                Студентка-медик, отвечает за адаптацию реабилитационных методик
+                под VR-среду. Участвует в клинических испытаниях и работе с
+                пациентами.
+              </p>
+              <div class="skill-array">
+                <span class="skill-chip">Реабилитология</span>
+                <span class="skill-chip">Клинические испытания</span>
+                <span class="skill-chip">Работа с пациентами</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Владислав Дятлов -->
+          <div class="cyber-operative">
+            <div class="bio-avatar">
+              <div class="neuro-port">👨‍💻</div>
+            </div>
+            <div class="operative-data">
+              <h3 class="callsign">Владислав Дятлов</h3>
+              <p class="specialization">Разработчик VR-решений</p>
+              <div class="metrics-grid">
+                <div class="metric-node">
+                  <span class="metric-value">2+</span>
+                  <span class="metric-label">года в VR-разработке</span>
+                </div>
+                <div class="metric-node">
+                  <span class="metric-value">студент</span>
+                  <span class="metric-label">IT-направления</span>
+                </div>
+              </div>
+              <p class="neuro-bio">
+                Студент технической специальности, создает и адаптирует VR-среды
+                для реабилитационных упражнений. Отвечает за техническую
+                реализацию проекта.
+              </p>
+              <div class="skill-array">
+                <span class="skill-chip">Unity3D</span>
+                <span class="skill-chip">C# разработка</span>
+                <span class="skill-chip">VR-технологии</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alliance-network" id="syndicate">
+      <div class="quantum-frame">
+        <div class="network-header">
+          <h2 class="network-title">
+            Наш <span class="accent-text">Синдикат</span>
+          </h2>
+          <p class="network-subtitle">
+            Стратегические альянсы с ведущими университетами и
+            исследовательскими центрами в области VR-эргореабилитации
+          </p>
+        </div>
+
+        <div class="syndicate-grid">
+          <div class="syndicate-node">
+            <div class="node-logo">
+              <div class="logo-visual">УлГУ</div>
+            </div>
+            <div class="node-data">
+              <h4 class="node-name">Ульяновский государственный университет</h4>
+              <p class="node-desc">
+                Научно-исследовательская база и поставка VR-оборудования для
+                эргореабилитации
+              </p>
+              <div class="syndicate-badge">Академический партнер</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="transmission-pod">
+          <div class="transmission-header">
+            <div class="transmission-icon">📡</div>
+            <div class="transmission-title">
+              <h3>Экспертное подтверждение</h3>
+              <p>Официальные отзывы от наших партнеров</p>
+            </div>
+          </div>
+
+          <div class="transmission-body">
+            <blockquote class="transmission-quote">
+              "Ульяновский государственный университет гордится сотрудничеством
+              с проектом VR-эргореабилитации. Наша научная база и современное
+              VR-оборудование позволяют создавать инновационные решения для
+              восстановления двигательных функций. Методики демонстрируют
+              выдающиеся результаты в клинических испытаниях и получают
+              положительные отзывы от пациентов."
+            </blockquote>
+
+            <div class="transmission-author">
+              <div class="author-signal">АП</div>
+              <div class="author-data">
+                <strong>Александр Петров</strong>
+                <span>Декан факультета информационных технологий УлГУ</span>
+                <span>Научный руководитель проекта с 2022 года</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="verification-grid">
+            <div class="verification-node">
+              <div class="verification-icon">🔒</div>
+              <span>Аккредитованный исследовательский центр</span>
+            </div>
+            <div class="verification-node">
+              <div class="verification-icon">⚡</div>
+              <span>Сертифицированные методики эргореабилитации</span>
+            </div>
+            <div class="verification-node">
+              <div class="verification-icon">🧪</div>
+              <span>Клинически апробировано и доказано</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quantum-gateway" id="initiate">
+      <div class="gateway-interface">
+        <!-- Левая часть - Информация -->
+        <div class="mission-brief">
+          <h2 class="gateway-title">
+            Начните VR-реабилитацию
+            <span class="accent-text">уже сегодня</span>
+          </h2>
+          <p class="gateway-desc">
+            Пройдите бесплатную диагностику и получите индивидуальную программу
+            VR-эргореабилитации с использованием технологий наших партнеров
+          </p>
+
+          <div class="protocol-stack">
+            <div class="protocol-node">
+              <div class="node-symbol">🎯</div>
+              <div class="node-data">
+                <strong>Индивидуальная программа</strong>
+                <span>Адаптация под ваши двигательные возможности и цели</span>
+              </div>
+            </div>
+            <div class="protocol-node">
+              <div class="node-symbol">⚡</div>
+              <div class="node-data">
+                <strong>30-минутная диагностика</strong>
+                <span>Комплексная оценка моторных функций и координации</span>
+              </div>
+            </div>
+            <div class="protocol-node">
+              <div class="node-symbol">🔓</div>
+              <div class="node-data">
+                <strong>Бесплатный старт</strong>
+                <span>Первичная консультация и подбор упражнений</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая часть - Форма -->
+        <div class="access-terminal">
+          <div class="terminal-header">
+            <h3>Записаться на диагностику</h3>
+            <p>Оставьте заявку для первичной консультации</p>
+          </div>
+
+          <form class="quantum-form" id="initiate-form">
+            <div class="input-matrix">
+              <label for="neuro-signal">ФИО *</label>
+              <input
+                type="text"
+                id="neuro-signal"
+                name="neuro-signal"
+                required
+                placeholder="Ваше полное имя"
+              />
+            </div>
+
+            <div class="input-matrix">
+              <label for="com-channel">Телефон *</label>
+              <input
+                type="tel"
+                id="com-channel"
+                name="com-channel"
+                required
+                placeholder="+7 (___)-___-__-__"
+              />
+            </div>
+
+            <div class="input-matrix">
+              <label for="data-stream">Email</label>
+              <input
+                type="email"
+                id="data-stream"
+                name="data-stream"
+                placeholder="Для отправки материалов"
+              />
+            </div>
+
+            <div class="input-matrix">
+              <label for="mission-brief">Особенности случая</label>
+              <textarea
+                id="mission-brief"
+                name="mission-brief"
+                rows="3"
+                placeholder="Опишите вашу ситуацию и цели реабилитации..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="initiate-protocol">
+              <span class="btn-label">Записаться на консультацию</span>
+            </button>
+
+            <div class="security-note">
+              <p>🛡️ Ваши данные защищены и используются только для связи</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="main-footer">
+      <div class="container">
+        <!-- Основная часть футера -->
+        <div class="footer-content">
+          <!-- Лого и описание -->
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-text">NeuroVR</span>
+            </div>
+            <p class="footer-description">
+              Инновационная VR-реабилитация для восстановления после травм,
+              инсультов и операций. Вернем радость движения в вашу жизнь.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="YouTube">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="VK">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2m3.02 14.75c-.41 1.5-1.97 2.62-3.47 2.62h-.25c-.75 0-1.48-.3-2.55-1.05-.63-.52-1.05-.78-1.59-.78-.23 0-.48.18-.63.45-.33.56-.43.97-.75 1.05-.23.07-.52-.07-.97-.45-1.16-.94-1.93-2.38-2.31-3.93-.18-.75-.05-1.16.23-1.16.3 0 .45.15.67.52.67 1.16 1.28 1.95 1.95 1.5.3-.23.23-.97.23-1.65 0-1.28-.38-2.25-1.05-2.38-.3-.07-.45-.15-.45-.3 0-.23.3-.52.67-.52h.45c.37 0 .67.15.82.45.3.67.6 1.8.6 2.25 0 .3-.07.45.15.45.23 0 .52-.23.82-.67.6-.9 1.28-2.25 1.65-2.25.18 0 .3.15.3.37 0 .6-.75 2.1-.75 2.48 0 .3.15.45.37.45.23 0 .6-.3 1.13-.9.75-.82 1.35-1.95 1.5-2.1.15-.23.3-.23.45-.23h.45c.23 0 .37.07.37.3 0 .52-1.05 2.55-1.05 2.78 0 .23.15.37.3.37.23 0 .45-.15.75-.45.67-.75 1.35-1.8 1.8-2.55.23-.37.45-.52.75-.52h.45c.23 0 .37.15.37.3 0 .23-.23.67-1.05 2.1-.23.37-.45.75-.6 1.05z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Telegram">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.78 5.42-.9 6.8-.06.67-.36.89-.89.56-2.45-1.83-3.57-2.98-5.79-4.78-.54-.45-.92-.68-.88-1.07.03-.31.46-.45.9-.67 2.47-1.09 4.13-1.8 6.67-2.79.54-.21 1.02-.1 1.24.45.23.57.21 1.84.05 2.9z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Навигация -->
+          <div class="footer-nav">
+            <div class="nav-column">
+              <h4>Навигация</h4>
+              <ul>
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#solution">Решение</a></li>
+                <li><a href="#how-it-works">Как это работает</a></li>
+                <li><a href="#benefits">Преимущества</a></li>
+                <li><a href="#technology">Технологии</a></li>
+                <li><a href="#testimonials">Отзывы</a></li>
+              </ul>
+            </div>
+
+            <div class="nav-column">
+              <h4>Услуги</h4>
+              <ul>
+                <li><a href="#">Реабилитация после инсульта</a></li>
+                <li><a href="#">Восстановление после травм</a></li>
+                <li><a href="#">Послеоперационная реабилитация</a></li>
+                <li><a href="#">Неврологические нарушения</a></li>
+                <li><a href="#">Возрастные изменения</a></li>
+              </ul>
+            </div>
+
+            <div class="nav-column">
+              <h4>Контакты</h4>
+              <div class="contact-info">
+                <div class="contact-item">
+                  <div class="contact-icon">📞</div>
+                  <div class="contact-details" style="color: white;">
+                    <a href="tel:+78001234567" style="color: white;">+7 (800) 123-45-67</a>
+                    <span>Бесплатный по России</span>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon">✉️</div>
+                  <div class="contact-details">
+                    <a href="mailto:info@neurovr.ru">info@neurovr.ru</a>
+                    <span>Ответим в течение часа</span>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon">📍</div>
+                  <div class="contact-details">
+                    <span>г. Москва, ул. Примерная, 123</span>
+                    <span>Пн-Пт: 9:00-21:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Нижняя часть футера -->
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2025 NeuroVR. Все права защищены.</p>
+          </div>
+
+          <div class="footer-legal">
+            <a href="#">Политика конфиденциальности</a>
+            <a href="#">Пользовательское соглашение</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/navbar.js"></script>
+    <script src="./assets/js/animate.js"></script>
+    <script src="./assets/js/animate1.js"></script>
+    <script src="./assets/js/modal.js"></script>
+    <script src="./assets/js/footer.js"></script>
+  </body>
+</html>
